@@ -19,9 +19,8 @@ services:
             - POSTGRES_USER=${POSTGRES_USER}
             - POSTGRES_DB=${POSTGRES_DATABASE}
     app:
-        # Pinned to the running version. Note this is a beta build; moving to a
-        # current stable release is a separate, deliberate upgrade.
-        image: joplin/server:3.0.1-beta
+        # Pinned to a specific stable release.
+        image: joplin/server:3.7.6
         depends_on:
             - db
         # No published port. nginx-proxy-manager used to forward joplin.till.wf

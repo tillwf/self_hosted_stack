@@ -6,7 +6,7 @@ services:
     # Pinned to the running version. `latest` floated and has since moved on
     # upstream, so a recreate would have jumped versions unannounced — the same
     # failure class that took Portainer down against Docker 29.
-    image: 'jc21/nginx-proxy-manager:2.12.1'
+    image: 'jc21/nginx-proxy-manager:2.17.1'
     container_name: nginx_proxy_app
     restart: unless-stopped
     # Only 80 and 443 are published. 81 is the admin UI, and publishing it put

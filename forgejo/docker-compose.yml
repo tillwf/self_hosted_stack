@@ -3,7 +3,7 @@ services:
     # Pinned like every other image here. Forgejo migrates its database on
     # first start of a new major and that is not reversible, so bump one major
     # at a time and take the volume snapshot first (see README).
-    image: codeberg.org/forgejo/forgejo:16.0.5
+    image: codeberg.org/forgejo/forgejo:17.0.2
     restart: always
     environment:
       # 1000 is the uid the previous Gitea wrote /home/till/gitea as, so the

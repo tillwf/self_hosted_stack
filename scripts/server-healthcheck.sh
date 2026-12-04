@@ -55,9 +55,6 @@ try:
 except Exception:
     print(999)' 2>/dev/null)
     [ "${age:-999}" -gt 2 ] && p "BACKUP: newest restic snapshot is ${age}d old (repo $RESTIC_REPOSITORY)"
-    case "$RESTIC_REPOSITORY" in
-        /*) p "BACKUP: repository $RESTIC_REPOSITORY is on this host; a disk loss takes the backups with it" ;;
-    esac
 else
     p "BACKUP: /etc/restic/env missing — no backup configured"
 fi
